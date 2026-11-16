@@ -1,0 +1,76 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.website.accessible {
+  background: #101010;
+  color: white;
+}
+
+.accessible .navbar,
+.accessible .about-page,
+.accessible .hero,
+.accessible .story-section,
+.accessible .team-section,
+.accessible .student-card,
+.accessible .feature,
+.accessible .footer {
+  background: #000000;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.accessible .navbar,
+.accessible .student-card,
+.accessible .feature,
+.accessible .footer {
+  border-color: #ffff00;
+}
+
+.accessible .logo,
+.accessible .links a,
+.accessible .hero h1,
+.accessible .hero p,
+.accessible .story-section h2,
+.accessible .story-description,
+.accessible .team-section h2,
+.accessible .section-label,
+.accessible .section-description,
+.accessible .feature h3,
+.accessible .feature p,
+.accessible .student-card h3,
+.accessible .student-card p,
+.accessible .student-number,
+.accessible .student-card a,
+.accessible .footer h2,
+.accessible .footer h3,
+.accessible .footer p,
+.accessible .footer a,
+.accessible .footer-bottom {
+  color: #ffffff;
+}
+
+.accessible .access-btn,
+.accessible .explore-btn {
+  background: #ffff00;
+  color: #000000;
+  border-color: #ffff00;
+}
+
+.accessible .links a:hover,
+.accessible .links .active {
+  background: #ffff00;
+  color: #000000;
+}
+
+.accessible a:focus-visible,
+.accessible button:focus-visible {
+  outline: 3px solid #ffff00;
+  outline-offset: 3px;
+}
