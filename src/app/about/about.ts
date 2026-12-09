@@ -1,4 +1,3 @@
-
 import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
@@ -7,21 +6,22 @@ import { Component, EventEmitter, Output } from '@angular/core';
   templateUrl: './about.html',
   styleUrl: './about.css'
 })
+
 export class About {
 
   @Output() accessibilityChange = new EventEmitter<boolean>();
 
   accessible = false;
 
-  student1Name = 'Shada';
-  student1Id = '123456789';
-  student1Email = 'student1@example.com';
-  student1Image = 'public/student1.jpg';
+  foodImage = '/wasiliFood.png';
 
-  student2Name = 'Nagham';
+  student1Name = 'Nagham';
+  student1Id = '123456789';
+  student1Image = '/student11.jpeg';
+
+  student2Name = 'Shada';
   student2Id = '987654321';
-  student2Email = 'student2@example.com';
-  student2Image = 'public/student2.jpg';
+  student2Image = '/student22.jpeg';
 
   changeAccessibility() {
     this.accessible = !this.accessible;

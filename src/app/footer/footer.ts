@@ -9,11 +9,10 @@ import { Component } from '@angular/core';
 })
 export class Footer {
 
-  siteName = 'WASILI';
-  student1Name = 'Student One';
-  student1Email = 'student1@example.com';
+  student1Name = 'Nagham Ewida';
+  student1Email = 'naghamew37@gmail.com';
 
-  student2Name = 'Student Two';
-  student2Email = 'student2@example.com';
+  student2Name = 'Shada Sawaed';
+  student2Email = 'shada.swa45@gmail.com';
 
 }

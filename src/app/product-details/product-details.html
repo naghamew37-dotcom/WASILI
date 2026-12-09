@@ -1,0 +1,48 @@
+<div class="product-details">
+
+  @if (product) {
+
+    <img [src]="product.image"
+         [alt]="product.name">
+
+    <div class="product-info">
+
+      <h2>{{ product.name }}</h2>
+
+      <p>{{ product.description }}</p>
+
+      <p>
+        <strong>Restaurant:</strong>
+        {{ product.restaurant }}
+      </p>
+
+      <p>
+        <strong>Ingredients:</strong>
+        {{ product.ingredients }}
+      </p>
+
+      <p>
+        <strong>Calories:</strong>
+        {{ product.calories }} kcal
+      </p>
+
+      <p>
+        <strong>Preparation Time:</strong>
+        {{ product.preparationTime }} minutes
+      </p>
+
+      <h3>₪{{ product.price }}</h3>
+
+    </div>
+
+  } @else {
+
+    <h2>Product Not Found</h2>
+
+  }
+
+  <button (click)="goHome()">
+    Back to Home
+  </button>
+
+</div>

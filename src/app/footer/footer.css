@@ -1,68 +1,42 @@
 
 .footer {
-  background: #303d32;
+  background: #293e30;
   color: white;
-  padding: 50px 8% 20px;
-  border-top: 5px solid #e76b37;
-  font-family: 'Segoe UI', Arial, sans-serif;
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 5px solid #f2a65a;
 }
 
-.footer-content {
-  max-width: 1100px;
-  margin: auto;
-  display: flex;
-  justify-content: space-between;
-  gap: 35px;
-  flex-wrap: wrap;
+.footer h2 {
+  font-size: 30px;
 }
 
-.footer-brand h2 {
-  font-size: 32px;
-  letter-spacing: 2px;
-  margin: 0;
-}
-
-.footer-brand h2 span {
-  color: #ffad75;
-}
-
-.footer-brand p {
-  color: #d3dfd0;
-  margin-top: 15px;
-}
-
-.footer-students h3 {
-  color: #ffbd8c;
-}
-
-.footer-students p {
-  margin: 14px 0 5px;
+.footer p {
+  color: #f2a65a;
   font-weight: bold;
 }
 
-.footer-students a {
-  color: #d3dfd0;
-  text-decoration: none;
-  overflow-wrap: anywhere;
+.students {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  margin-top: 20px;
 }
 
-.footer-students a:hover {
+.students h3 {
+  font-size: 18px;
+}
+
+.students a {
   color: white;
+  text-decoration: none;
+}
+
+.students a:hover {
   text-decoration: underline;
 }
 
-.footer-bottom {
-  text-align: center;
-  border-top: 1px solid #627365;
-  margin-top: 40px;
-  padding-top: 20px;
-  color: #d3dfd0;
-  font-size: 13px;
-}
-
-@media (max-width: 600px) {
-  .footer-content {
-    flex-direction: column;
-    text-align: center;
-  }
+:host-context(.dark-mode) .footer {
+  background: #101d15;
 }

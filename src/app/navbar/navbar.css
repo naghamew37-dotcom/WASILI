@@ -1,74 +1,48 @@
 
 .navbar {
+  background: #ffffff;
+  padding: 18px 6%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
-  padding: 18px 7%;
-  background: #ffffff;
-  box-shadow: 0 3px 15px rgba(60, 45, 30, 0.06);
-  font-family: 'Segoe UI', Arial, sans-serif;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 1px solid #dbe6d7;
 }
 
 .logo {
+  color: #29372b;
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.logo span {
+  color: #f2a65a;
+}
+
+.nav-links {
   display: flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 27px;
-  font-weight: 800;
-  color: #30352d;
-  letter-spacing: 1px;
-}
-
-.logo-icon {
-  font-size: 27px;
-  margin-right: 8px;
-}
-
-.logo-dot {
-  color: #e76b37;
-}
-
-.links {
-  display: flex;
-  align-items: center;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 25px;
 }
 
-.links a {
+.nav-links a {
+  color: #29372b;
   text-decoration: none;
-  color: #605f58;
-  padding: 11px 17px;
-  border-radius: 25px;
-  font-size: 14px;
-  font-weight: 600;
-  transition: 0.3s;
+  font-weight: bold;
 }
 
-.links a:hover {
-  background: #fff0dc;
-  color: #d45d2b;
+.nav-links a:hover {
+  color: #557c55;
 }
 
-.links .active {
-  background: #e76b37;
+:host-context(.dark-mode) .navbar {
+  background: #24382a;
+  border-color: #45644a;
+}
+
+:host-context(.dark-mode) .logo,
+:host-context(.dark-mode) .nav-links a {
   color: white;
-}
-
-@media (max-width: 700px) {
-  .navbar {
-    flex-direction: column;
-    padding: 15px;
-  }
-
-  .links {
-    justify-content: center;
-    gap: 4px;
-  }
-
-  .links a {
-    font-size: 12px;
-    padding: 8px 10px;
-  }
 }

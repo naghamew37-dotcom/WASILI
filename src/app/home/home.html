@@ -1,0 +1,66 @@
+<div class="container py-5">
+
+  <h2 class="text-center mb-4">
+    Most Popular Dishes
+  </h2>
+
+  <div class="row g-4 justify-content-center">
+
+    @for (product of products; track product.id) {
+
+      <div class="col-md-4">
+
+        <div class="card" [ngClass]="'h-100'">
+
+          <img [src]="product.image"
+               [alt]="product.name"
+               class="card-img-top">
+
+          <div class="card-body">
+
+            <h5 class="card-title">
+              {{ product.name }}
+            </h5>
+
+            <p class="card-text">
+              {{ product.description }}
+            </p>
+
+            <p class="price">
+              ₪{{ product.price }}
+            </p>
+
+            <a [routerLink]="['/product', product.id]"
+               class="btn btn-success">
+              View Details
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    }
+
+  </div>
+
+</div>
+
+<div class="social-media text-center">
+
+  <h3>Follow WASILI</h3>
+
+  <a href="https://www.instagram.com/" target="_blank">
+    Instagram
+  </a>
+
+  <a href="https://www.facebook.com/" target="_blank">
+    Facebook
+  </a>
+
+  <a href="https://www.tiktok.com/" target="_blank">
+    TikTok
+  </a>
+
+</div>

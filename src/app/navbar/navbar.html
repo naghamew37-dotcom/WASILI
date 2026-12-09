@@ -1,17 +1,19 @@
-
 <nav class="navbar">
 
-  <div class="logo">
-    <span class="logo-icon">🍴</span>
-    WASILI<span class="logo-dot">.</span>
-  </div>
+  <h2 class="logo">WASILI<span>.</span></h2>
 
-  <div class="links">
-    <a href="#" (click)="$event.preventDefault()" class="active">Home</a>
-    <a href="#" (click)="$event.preventDefault()">Catalog</a>
-    <a href="#" (click)="$event.preventDefault()">Cart</a>
-    <a href="#" (click)="$event.preventDefault()">About us</a>
-    <a href="#" (click)="$event.preventDefault()">Login</a>
+  <div class="nav-links">
+
+    <a routerLink="/home">Home</a>
+
+    <a routerLink="/catalog">Catalog</a>
+
+    <a routerLink="/cart">Cart</a>
+
+    <a routerLink="/about">About us</a>
+
+    <a routerLink="/login">Login</a>
+
   </div>
 
 </nav>

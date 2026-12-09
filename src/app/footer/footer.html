@@ -1,31 +1,26 @@
 
 <footer class="footer">
 
-  <div class="footer-content">
+  <h2>WASILI</h2>
 
-    <div class="footer-brand">
-      <h2>{{ siteName }}<span>.</span></h2>
-      <p>Creating meaningful digital experiences.</p>
-    </div>
+  <p>Created By</p>
 
-    <div class="footer-students">
-      <h3>Created By</h3>
+  <div class="students">
 
-      <p>{{ student1Name }}</p>
+    <div>
+      <h3>{{ student1Name }}</h3>
       <a [href]="'mailto:' + student1Email">
         {{ student1Email }}
       </a>
+    </div>
 
-      <p>{{ student2Name }}</p>
+    <div>
+      <h3>{{ student2Name }}</h3>
       <a [href]="'mailto:' + student2Email">
         {{ student2Email }}
       </a>
     </div>
 
-  </div>
-
-  <div class="footer-bottom">
-    © 2026 WASILI | Angular Student Project
   </div>
 
 </footer>

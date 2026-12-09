@@ -1,154 +1,60 @@
+<div class="about-page">
 
-<section class="about-page">
+  <section class="about-intro">
 
-  <div class="hero">
+    <h1>About WASILI</h1>
 
-    <div class="hero-text">
 
-      <p class="eyebrow">
-        FRESH • FAST • DELICIOUS
-      </p>
+<p>
+  WASILI is an online food ordering platform
+  designed to connect customers with restaurants
+  and local food businesses. The platform allows
+  users to explore menus, discover a variety of
+  dishes, and order their favorite meals easily.
+</p>
 
-      <h1>Good Food,<br>Good Mood.</h1>
+<p>
+  Our goal is to provide a fast, convenient,
+  and user-friendly food ordering experience.
+</p>
 
-      <p class="hero-description">
-        Welcome to WASILI!
-        Your favorite meals, made with love
-        and delivered with care.
-      </p>
+    <button class="access-btn" type="button"
+            (click)="changeAccessibility()">
+      {{ accessible ? 'Light Mode' : 'Dark Mode' }}
+    </button>
 
-      <button class="explore-btn" type="button">
-        Explore Our Menu
-      </button>
+  </section>
 
-      <button class="access-btn"
-              type="button"
-              (click)="changeAccessibility()">
-        {{ accessible ? '☀ Light Mode' : '◐ Accessibility Mode' }}
-      </button>
+  <section class="team-section">
 
-    </div>
-
-    <div class="hero-image">
-      <img src="assets/food-hero.jpg"
-           alt="Delicious Food">
-    </div>
-
-  </div>
-
-  <div class="story-section">
-
-    <p class="section-label">OUR STORY</p>
-
-    <h2>Made with love, served with joy.</h2>
-
-    <p class="story-description">
-      WASILI is a modern food ordering website
-      designed to make discovering and ordering
-      delicious meals simple and enjoyable.
-    </p>
-
-    <div class="features">
-
-      <div class="feature">
-        <span>🥗</span>
-        <h3>Fresh Food</h3>
-        <p>Delicious meals and fresh ingredients.</p>
-      </div>
-
-      <div class="feature">
-        <span>🚀</span>
-        <h3>Fast Service</h3>
-        <p>Simple and convenient food ordering.</p>
-      </div>
-
-      <div class="feature">
-        <span>❤️</span>
-        <h3>Made with Love</h3>
-        <p>Every meal brings a little happiness.</p>
-      </div>
-
-    </div>
-
-  </div>
-
-  <div class="team-section">
-
-    <p class="section-label">THE CREATORS</p>
     <h2>Meet Our Team</h2>
-
-    <p class="section-description">
-      Meet the developers behind WASILI.
-    </p>
 
     <div class="team-container">
 
-      <!-- Student 1 -->
       <div class="student-card">
 
-        <div class="image-box">
-          <img [src]="student1Image"
-               alt="Student 1">
-        </div>
-
-        <span class="student-number">01 / CREATOR</span>
+        <img [src]="student1Image"
+             [alt]="student1Name">
 
         <h3>{{ student1Name }}</h3>
 
-        <p class="student-role">Software Developer</p>
-
-        <div class="line"></div>
-
-        <p class="student-info">
-          Student ID: {{ student1Id }}
-        </p>
-
-        <p class="student-text">
-          Passionate about programming,
-          design and creative solutions.
-        </p>
-
-        <a [href]="'mailto:' + student1Email"
-           class="email">
-          ✉ {{ student1Email }}
-        </a>
+        <p>Student ID: {{ student1Id }}</p>
 
       </div>
 
-      <!-- Student 2 -->
       <div class="student-card">
 
-        <div class="image-box">
-          <img [src]="student2Image"
-               alt="Student 2">
-        </div>
-
-        <span class="student-number">02 / CREATOR</span>
+        <img [src]="student2Image"
+             [alt]="student2Name">
 
         <h3>{{ student2Name }}</h3>
 
-        <p class="student-role">Software Developer</p>
-
-        <div class="line"></div>
-
-        <p class="student-info">
-          Student ID: {{ student2Id }}
-        </p>
-
-        <p class="student-text">
-          Inspired by technology,
-          innovation and teamwork.
-        </p>
-
-        <a [href]="'mailto:' + student2Email"
-           class="email">
-          ✉ {{ student2Email }}
-        </a>
+        <p>Student ID: {{ student2Id }}</p>
 
       </div>
 
     </div>
 
-  </div>
+  </section>
 
-</section>
+</div>

@@ -1,0 +1,19 @@
+.error-page {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.error-page h1 {
+  font-size: 100px;
+  color: #557c55;
+  font-weight: bold;
+}
+
+.error-page h2 {
+  font-size: 30px;
+  color: #557c55;
+}
+
+.error-page p {
+  font-size: 18px;
+}

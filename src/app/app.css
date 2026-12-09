@@ -15,3 +15,11 @@
   flex: 1;
   min-width: 0;
 }
+
+.website.dark-mode {
+  background: #17251c;
+  color: white;
+}
+[hidden] {
+  display: none !important;
+}
