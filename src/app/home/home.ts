@@ -1,7 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { Product } from '../models/product';
 import { products } from '../models/data';
 
 @Component({
@@ -14,6 +13,6 @@ import { products } from '../models/data';
 
 export class Home {
 
-  products: Product[] = products;
+  products = products.slice(0, 5);
 
 }

@@ -1,0 +1,16 @@
+<div class="list-group">
+
+  @for (name of categories; track name) {
+
+    <button
+      class="list-group-item list-group-item-action"
+      [class.active]="selected === name"
+      (click)="select(name)">
+
+      {{ name }}
+
+    </button>
+
+  }
+
+</div>
